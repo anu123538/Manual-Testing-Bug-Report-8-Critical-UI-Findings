@@ -17,12 +17,13 @@ I have identified **8 significant bugs**, including:
 
 ## 📁 Repository Structure
 - `Manual_Testing_Report.xlsx`: Detailed bug report with steps, severity, and priority.
-- `/Evidence`: Screenshots of the identified bugs (Error 520, UI glitches, etc.).
+- `Evidence`: Screenshots of the identified bugs (Error 520, UI glitches, etc.).
 
 ## 🚀 How to Review
 1. Open the `Manual_Testing_Report.xlsx` to see the full list of bugs.
 2. Refer to the `Evidence` folder for visual proof of the reported issues.
 
----
+
 **Author:** -Anuththra
+
 **Connect with me on LinkedIn:** [https://www.linkedin.com/in/anuththara-amarasingha-43b03a311/]
